@@ -1,0 +1,6 @@
+descargas_temporales/
+*.xlsx
+Earthquake_Database.csv
+error_selenium.png
+__pycache__/
+*.pyc
